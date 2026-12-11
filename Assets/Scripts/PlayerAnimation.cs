@@ -1,3 +1,5 @@
+using System.Runtime.CompilerServices;
+using UnityEditor.Build;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -17,6 +19,8 @@ public class PlayerAnimation : MonoBehaviour
     private Animator animator;
     private Rigidbody2D rb;
 
+    private PlayerMove playermove;
+
     private bool isJumping;
 
 
@@ -27,6 +31,12 @@ public class PlayerAnimation : MonoBehaviour
         animator = GetComponent<Animator>();
         spriteRenderer = GetComponent<SpriteRenderer>();
         rb=GetComponent<Rigidbody2D>();
+        playermove = GetComponent<PlayerMove>();
+    }
+
+    private void Start()
+    {
+        
     }
 
 
@@ -69,6 +79,11 @@ public class PlayerAnimation : MonoBehaviour
          animator.SetBool("isRun", isRunPressed);
          animator.SetBool("isJump", isJumping);
          animator.SetBool("isGrounded", isGrounded);
+        //벽타기 애니메이션
+        if (playermove.IsWallHang == true)
+        {
+            animator.SetBool("isWallHang", true);
+        }
     } 
 }
 

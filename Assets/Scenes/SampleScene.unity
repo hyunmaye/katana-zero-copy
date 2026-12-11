@@ -185,7 +185,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.44756985, y: -0.06393814}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -195,7 +195,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.5140667, y: 1.1278763}
   m_EdgeRadius: 0
 --- !u!1 &261849436
 GameObject:
@@ -229,14 +229,14 @@ Transform:
   m_Children: []
   m_Father: {fileID: 7249103096969004959}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!58 &261849438
-CircleCollider2D:
+--- !u!61 &261849438
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 261849436}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -259,12 +259,22 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
+  m_Offset: {x: -0.12148285, y: 0.10869503}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.9104881, y: 0.29667473}
+  m_EdgeRadius: 0
 --- !u!1 &290684395
 GameObject:
   m_ObjectHideFlags: 0
@@ -77622,17 +77632,19 @@ MonoBehaviour:
   moveAction: {fileID: -1680190386980627800, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   jumpPower: 40
   jumpAction: {fileID: -2099379676528639254, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  groundCheck: {fileID: 261849437}
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
-  groundCheckRadius: 0.1
-  wallCollider: {fileID: 953845268}
+  groundCheckCollider: {fileID: 261849438}
   wallLayer:
     serializedVersion: 2
     m_Bits: 64
   wallCheckLeft: {fileID: 1802501582}
   wallCheckRight: {fileID: 136124449}
+  wallHangTime: 5
+  hangGravityMultiplier: 0.03
+  slideGravityMultiplier: 0.2
+  wallDamping: 6
 --- !u!1 &943797444
 GameObject:
   m_ObjectHideFlags: 0
@@ -92081,7 +92093,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.25575447, y: -0.03196907}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -92091,7 +92103,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.48849106, y: 1.0639381}
   m_EdgeRadius: 0
 --- !u!1 &1890496449
 GameObject:
